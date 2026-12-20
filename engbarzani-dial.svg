@@ -25,7 +25,7 @@
 <circle cx="1084" cy="200" r="86" fill="url(#well)"/>
 <circle cx="1084" cy="200" r="86" fill="none" stroke="#1d2127" stroke-opacity="0.25"/>
 <circle cx="1084" cy="201" r="86" fill="none" stroke="#ffffff" stroke-opacity="0.7"/>
-<g><animateTransform attributeName="transform" type="rotate" values="360 1084 200;0 1084 200" dur="12s" repeatCount="indefinite"/><circle cx="1084" cy="126" r="3.2" fill="#1d2127"/><circle cx="1084" cy="127" r="3.2" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="0.8"/></g><text x="1084" y="212" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="34" font-weight="600" fill="#1d2127">&lt;AI/&gt;</text>
+<text x="1084" y="212" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', Consolas, Menlo, monospace" font-size="34" font-weight="600" fill="#1d2127">&lt;AI/&gt;</text>
 </g>
 <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="19.25" fill="none" stroke="#9aa3ae" stroke-opacity="0.6" stroke-width="1.5"/>
 </svg>
