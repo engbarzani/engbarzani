@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile.svg" width="100%" alt="engbarzani, Rovan BSK: Computer Engineer, AI and Software Developer" />
+  <img src="engbarzani-profile.svg" width="100%" alt="engbarzani, Rovan BSK: Computer Engineer, AI and Software Developer" />
 </p>
 
 I'm Rovan, a computer engineer working on AI and software.
